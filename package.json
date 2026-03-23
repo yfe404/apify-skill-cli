@@ -14,7 +14,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yfe/apify-skill-cli.git"
+    "url": "git+https://github.com/yfe404/apify-skill-cli.git"
   },
   "keywords": [
     "apify",
