@@ -1,0 +1,28 @@
+{
+  "name": "apify-skill",
+  "version": "2.0.2",
+  "description": "Create, manage, and install AI agent skills from the Anything-to-Skill Actor",
+  "bin": {
+    "apify-skill": "./index.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "index.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yfe/apify-skill-cli.git"
+  },
+  "keywords": [
+    "apify",
+    "skills",
+    "ai-agent",
+    "claude",
+    "cli"
+  ],
+  "license": "MIT",
+  "dependencies": {}
+}
